@@ -24,6 +24,7 @@ def build_text():
         text = text[:LIMIT].rstrip()
         if " " in text:
             text = text[:text.rfind(" ")].rstrip()
+        text = text.rstrip(",;:").rstrip()
     return text
 
 
